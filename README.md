@@ -7,7 +7,7 @@ This project explores the relationship between workout habits, calories burned, 
 1. How does workout frequency relate to body fat percentage?
 2. How does workout duration relate to calories burned?
 3. Which workout types burn the most calories?
-4. What is the relationship between heart rate and calories burned?
+4. Is there a relationship between age and body fat percentage?
 
 ## Dataset
 Gym Members Exercise Dataset from Kaggle.
@@ -29,4 +29,4 @@ Simple linear regression will be used to predict calories burned based on workou
 - Report: Project reports
 
 ## Project Status
-In progress.
+Completed. 
